@@ -51,11 +51,11 @@
 
 [cols="1,2,4", options="header"]
 |===
-|#|날짜|스터디내용
-|1|16.09.03|객체지향 Overview
-|2|16.09.24|ValueObject와 ReferenceObject
-|3|16.10.01|Aggregate와 Repository - 1
-|4|16.10.08|Aggregate와 Repository - 2
-|5|16.10.15|Object-Relational Mapping 이해하기
-|6||프로젝트 진행(1)
-|7||프로젝트 진행(2)
+|#|날짜     |진행|스터디내용
+|1|16.09.03|O  |객체지향 Overview
+|2|16.09.24|O  |ValueObject와 ReferenceObject
+|3|16.10.01|O  |Aggregate와 Repository - 1
+|4|16.10.08|   |Aggregate와 Repository - 2
+|5|16.10.15|   |Object-Relational Mapping 이해하기
+|6|16.10.22|   |프로젝트 진행(1)
+|7|16.10.29|   |프로젝트 진행(2)
