@@ -39,9 +39,10 @@
 |#|날짜     |진행|스터디내용
 |1|16.09.03|O  |객체지향 Overview
 |2|16.09.24|O  |ValueObject와 ReferenceObject
-|3|16.10.01|   |Aggregate와 Repository - 1
-|4|16.10.08|   |Aggregate와 Repository - 2
-|5|16.10.15|   |Object-Relational Mapping 이해하기
-|6|16.10.22|   |프로젝트 진행(1)
-|7|16.10.29|   |프로젝트 진행(2)
+|3|16.10.01|O  |Aggregate와 Repository
+|4|16.10.08|O  |Spring Boot, 개발환경구성
+|5|16.10.15|O  |JPA - 1
+|6|16.10.22|O  |JPA - 2
+|7|16.11.05|   |TDD - 1
+|8|16.11.12|   |TDD - 2
 |===
